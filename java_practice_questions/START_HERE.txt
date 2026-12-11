@@ -1,0 +1,6 @@
+MCA Sem I – OOP Using Java | 25 solved journal programs
+
+Each Q folder contains its own Java source file(s) and README with logic/sample output.
+Q12 has three source files because it demonstrates a package. Q05 also includes the alternate pattern version from the journal.
+
+To run: create a Java project in Eclipse, recreate the folder/package structure for the question, add the .java file(s), then Run the class containing main(). For Q12, keep Stars.java and Planet.java inside package Sun and Satellite.java outside it.
